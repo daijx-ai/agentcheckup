@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AgentCheckup report</title>
+<style>
+:root{--bg:#f5f4ef;--panel:#fff;--ink:#171714;--muted:#6c6a62;--line:#d9d6cb;--green:#17633d;--amber:#8b5b08;--red:#9d2d2d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.wrap{width:min(1080px,calc(100% - 32px));margin:0 auto;padding:48px 0 72px}.top{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding-bottom:26px;border-bottom:1px solid var(--line)}.brand{display:flex;gap:14px;align-items:center}.mark{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--panel);font-weight:800}.eyebrow{margin:0;color:var(--muted);font:700 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;text-transform:uppercase;letter-spacing:.08em}h1,h2,h3,p{margin-top:0}h1{margin-bottom:4px;font-size:28px;letter-spacing:-.04em}.summary{display:flex;gap:20px}.metric strong{display:block;font-size:24px}.metric span{color:var(--muted);font-size:12px}.promise{margin:26px 0;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--panel) 72%,transparent)}.promise strong{color:var(--green)}.grid{display:grid;gap:14px}.runtime{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.runtime header{display:flex;justify-content:space-between;gap:16px;align-items:center}.runtime h2{margin:3px 0 0;font-size:20px}.detected{padding:4px 9px;border-radius:999px;font-size:11px;font-weight:750}.detected.yes{color:var(--green);background:#e6f3ea}.detected.no{color:var(--muted);background:#eeece5}.claims{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:18px 0}.claim{min-width:0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}.claim span,.claim small,.claim em{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.claim span{font-size:11px;text-transform:uppercase;color:var(--muted)}.claim strong{font-size:20px}.claim small{font:10px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted)}.claim em{margin-top:5px;color:var(--muted);font:normal 9px ui-monospace,SFMono-Regular,Menlo,monospace}.claim.pass strong{color:var(--green)}.claim.unknown strong{color:var(--amber)}.runtime footer{display:flex;gap:18px;color:var(--muted);font-size:12px}.section-title{margin:34px 0 12px}.findings{display:grid;gap:10px}.finding{padding:16px 18px;border-left:4px solid var(--amber);background:var(--panel);border-radius:8px}.finding>div{display:flex;gap:8px;align-items:center}.finding.critical{border-left-color:var(--red)}.finding.info{border-left-color:var(--muted)}.finding h3{margin:8px 0}.finding p{margin:5px 0;color:var(--muted)}.privacy{margin-top:34px;padding:22px;border:1px solid var(--line);border-radius:16px}.privacy ul{columns:2;margin-bottom:0;padding-left:20px}.fine{margin-top:18px;color:var(--muted);font-size:12px}@media(max-width:720px){.top{display:block}.summary{margin-top:22px}.claims{grid-template-columns:repeat(2,1fr)}.runtime footer{display:grid;gap:3px}.privacy ul{columns:1}}
+</style>
+</head>
+<body><main class="wrap">
+  <section class="top"><div class="brand"><div class="mark">AC</div><div><p class="eyebrow">Local coding-agent state doctor</p><h1>AgentCheckup</h1><p>A marker is not configuration. Stored state is not a running process. Every word needs evidence.</p></div></div><div class="summary"><div class="metric"><strong>5/5</strong><span>runtimes found</span></div><div class="metric"><strong>4</strong><span>findings</span></div><div class="metric"><strong>24.6 GB</strong><span>state storage</span></div></div></section>
+  <p class="promise"><strong>Synthetic demo data · Demo fixture</strong> This page does not describe a real machine.</p>
+  <p class="promise"><strong>Read-only quick scan.</strong> No message bodies, config values, process arguments, network calls, or agent-state mutations.</p>
+  <section class="grid"><article class="runtime">
+    <header><div><p class="eyebrow">claude-code</p><h2>Claude Code</h2></div><span class="detected yes">found</span></header>
+    <div class="claims"><div class="claim pass"><span>config_marker</span><strong>✓</strong><small>demo_config_marker</small><em>~/.claude/settings.json</em></div><div class="claim pass"><span>state_present</span><strong>✓</strong><small>demo_state_root</small><em>~/.claude/projects</em></div><div class="claim pass"><span>running</span><strong>✓</strong><small>demo_process_observed</small><em>process:claude-code</em></div><div class="claim unknown"><span>delivered</span><strong>?</strong><small>delivery_receipt_not_scanned</small><em>delivery_receipt_not_scanned</em></div><div class="claim unknown"><span>verified</span><strong>?</strong><small>no_canary_was_run</small><em>no_canary_was_run</em></div></div>
+    <footer><span>1.2 GB</span><span>2163 entries</span><span>latest 2026-07-11T05:42:00.000Z</span></footer>
+  </article><article class="runtime">
+    <header><div><p class="eyebrow">codex</p><h2>Codex</h2></div><span class="detected yes">found</span></header>
+    <div class="claims"><div class="claim pass"><span>config_marker</span><strong>✓</strong><small>demo_config_marker</small><em>~/.codex/config.toml</em></div><div class="claim pass"><span>state_present</span><strong>✓</strong><small>demo_state_root</small><em>~/.codex/sessions</em></div><div class="claim pass"><span>running</span><strong>✓</strong><small>demo_process_observed</small><em>process:codex</em></div><div class="claim unknown"><span>delivered</span><strong>?</strong><small>delivery_receipt_not_scanned</small><em>delivery_receipt_not_scanned</em></div><div class="claim unknown"><span>verified</span><strong>?</strong><small>no_canary_was_run</small><em>no_canary_was_run</em></div></div>
+    <footer><span>5.5 GB</span><span>789 entries</span><span>latest 2026-07-11T05:51:00.000Z</span></footer>
+  </article><article class="runtime">
+    <header><div><p class="eyebrow">cursor</p><h2>Cursor</h2></div><span class="detected yes">found</span></header>
+    <div class="claims"><div class="claim pass"><span>config_marker</span><strong>✓</strong><small>demo_config_marker</small><em>~/Library/Application Support/Cursor/User/settings.json</em></div><div class="claim pass"><span>state_present</span><strong>✓</strong><small>demo_state_root</small><em>~/Library/Application Support/Cursor/User/workspaceStorage</em></div><div class="claim unknown"><span>running</span><strong>?</strong><small>demo_process_not_observed</small><em>demo_process_not_observed</em></div><div class="claim unknown"><span>delivered</span><strong>?</strong><small>delivery_receipt_not_scanned</small><em>delivery_receipt_not_scanned</em></div><div class="claim unknown"><span>verified</span><strong>?</strong><small>no_canary_was_run</small><em>no_canary_was_run</em></div></div>
+    <footer><span>17.4 GB</span><span>3812 entries</span><span>latest 2026-07-11T04:58:00.000Z</span></footer>
+  </article><article class="runtime">
+    <header><div><p class="eyebrow">openclaw</p><h2>OpenClaw</h2></div><span class="detected yes">found</span></header>
+    <div class="claims"><div class="claim pass"><span>config_marker</span><strong>✓</strong><small>demo_config_marker</small><em>~/.openclaw/openclaw.json</em></div><div class="claim pass"><span>state_present</span><strong>✓</strong><small>demo_state_root</small><em>~/.openclaw/agents</em></div><div class="claim pass"><span>running</span><strong>✓</strong><small>demo_process_observed</small><em>process:openclaw</em></div><div class="claim unknown"><span>delivered</span><strong>?</strong><small>delivery_receipt_not_scanned</small><em>delivery_receipt_not_scanned</em></div><div class="claim unknown"><span>verified</span><strong>?</strong><small>no_canary_was_run</small><em>no_canary_was_run</em></div></div>
+    <footer><span>384.0 MB</span><span>461 entries</span><span>latest 2026-07-11T05:20:00.000Z</span></footer>
+  </article><article class="runtime">
+    <header><div><p class="eyebrow">hermes</p><h2>Hermes</h2></div><span class="detected yes">found</span></header>
+    <div class="claims"><div class="claim pass"><span>config_marker</span><strong>✓</strong><small>demo_config_marker</small><em>~/.hermes/config.yaml</em></div><div class="claim absent"><span>state_present</span><strong>—</strong><small>demo_state_missing</small><em>demo_state_missing</em></div><div class="claim pass"><span>running</span><strong>✓</strong><small>demo_process_observed</small><em>process:hermes</em></div><div class="claim unknown"><span>delivered</span><strong>?</strong><small>delivery_receipt_not_scanned</small><em>delivery_receipt_not_scanned</em></div><div class="claim unknown"><span>verified</span><strong>?</strong><small>no_canary_was_run</small><em>no_canary_was_run</em></div></div>
+    <footer><span>128.0 MB</span><span>411 entries</span><span>latest unknown</span></footer>
+  </article></section>
+  <h2 class="section-title">Findings</h2>
+  <section class="findings"><article class="finding warning">
+    <div><span>warning</span><strong>AC101</strong></div>
+    <h3>Codex state storage exceeds the warning threshold.</h3>
+    <p><b>Evidence</b> ~/.codex/sessions</p>
+    <p><b>Next</b> Review the reported roots and the runtime&#039;s retention documentation before changing any files.</p>
+  </article><article class="finding warning">
+    <div><span>warning</span><strong>AC101</strong></div>
+    <h3>Cursor state storage exceeds the warning threshold.</h3>
+    <p><b>Evidence</b> ~/Library/Application Support/Cursor/User/workspaceStorage</p>
+    <p><b>Next</b> Review the reported roots and the runtime&#039;s retention documentation before changing any files.</p>
+  </article><article class="finding warning">
+    <div><span>warning</span><strong>AC104</strong></div>
+    <h3>Hermes has a config marker but no state root was observed.</h3>
+    <p><b>Evidence</b> ~/.hermes/config.yaml, ~/.hermes/sessions</p>
+    <p><b>Next</b> Confirm the runtime&#039;s configured home and whether it has been started at least once.</p>
+  </article><article class="finding warning">
+    <div><span>warning</span><strong>AC108</strong></div>
+    <h3>Hermes process was observed but no state root was found.</h3>
+    <p><b>Evidence</b> process:hermes, ~/.hermes/sessions</p>
+    <p><b>Next</b> Confirm whether the process uses a non-default home or profile.</p>
+  </article></section>
+  <section class="privacy"><p class="eyebrow">Privacy receipt</p><h2>What this scan did not do</h2><ul><li>Read message bodies: no</li><li>Read config values: no</li><li>Capture process arguments: no</li><li>Make network calls: no</li><li>Mutate agent state: no</li><li>Run a delivery canary: no</li></ul><p class="fine">Generated 2026-07-11T06:00:00.000Z · demo · schema 0.1.0</p></section>
+</main></body></html>

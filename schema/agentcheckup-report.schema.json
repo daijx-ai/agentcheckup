@@ -1,0 +1,42 @@
+{
+  "$id": "agentcheckup-report.schema.json",
+  "title": "AgentCheckup report",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "platform",
+    "privacy",
+    "summary",
+    "runtimes",
+    "findings"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "0.1.0" },
+    "generatedAt": { "type": "string" },
+    "platform": { "type": "string" },
+    "privacy": {
+      "type": "object",
+      "required": ["readMessageBodies", "readConfigValues", "processArgumentsCaptured", "networkCalls", "mutations"]
+    },
+    "summary": {
+      "type": "object",
+      "required": ["runtimesKnown", "runtimesFound", "totalBytes", "totalEntries"]
+    },
+    "runtimes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "detected", "claims", "roots", "totals", "activity"]
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ruleId", "severity", "runtimeId", "message", "evidence", "remediation"]
+      }
+    }
+  }
+}

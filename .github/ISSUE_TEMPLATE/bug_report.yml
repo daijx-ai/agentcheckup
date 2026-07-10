@@ -1,0 +1,34 @@
+name: Bug report
+description: Report an incorrect state, path, or finding without sharing private agent data.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not paste transcripts, config values, tokens, cookies, or real session IDs."
+  - type: dropdown
+    id: runtime
+    attributes:
+      label: Runtime
+      options: [Claude Code, Codex, Cursor, OpenClaw, Hermes, CLI or report]
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Sanitized observed result
+      description: Include the claim/finding id and replace home paths with ~.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected proof boundary
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AgentCheckup version
+    validations:
+      required: true

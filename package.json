@@ -1,0 +1,37 @@
+{
+  "name": "agentcheckup",
+  "version": "0.1.0",
+  "description": "Read-only health checks for every coding agent on your machine.",
+  "type": "module",
+  "bin": {
+    "agentcheckup": "./bin/agentcheckup.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/agentcheckup.mjs && node --check src/*.mjs && node --test",
+    "demo": "node bin/agentcheckup.mjs report --demo --now 2026-07-11T06:00:00.000Z --html docs/demo.html && node scripts/build-terminal-svg.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin",
+    "src",
+    "schema",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "openclaw",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daijx66-crypto/agentcheckup.git"
+  }
+}
