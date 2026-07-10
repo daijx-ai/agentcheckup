@@ -21,17 +21,21 @@ stays `unknown`; it is never promoted to success or failure.
 ## Try it
 
 ```bash
+npx --yes github:daijx66-crypto/agentcheckup
+```
+
+Or clone it (Node.js 22+, no install step):
+
+```bash
 git clone https://github.com/daijx66-crypto/agentcheckup.git
 cd agentcheckup
 node bin/agentcheckup.mjs
 ```
 
-No install step is required. Node.js 22+ is the only runtime requirement.
-
 Want to see the full five-agent report without scanning your machine?
 
 ```bash
-node bin/agentcheckup.mjs doctor --demo
+npx --yes github:daijx66-crypto/agentcheckup --demo
 ```
 
 The top-level `schemaVersion` is `0.1.0`; see

@@ -26,10 +26,8 @@ still unknown.**
 ## First-minute path
 
 ```bash
-git clone https://github.com/daijx66-crypto/agentcheckup.git
-cd agentcheckup
-node bin/agentcheckup.mjs doctor
-node bin/agentcheckup.mjs report --html agentcheckup-report.html
+npx --yes github:daijx66-crypto/agentcheckup
+npx --yes github:daijx66-crypto/agentcheckup report --html agentcheckup-report.html
 ```
 
 Expected first screen:
