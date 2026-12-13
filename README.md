@@ -15,7 +15,7 @@ stays `unknown`; it is never promoted to success or failure.
 
 ![AgentCheckup synthetic terminal demo](docs/terminal.svg)
 
-> The image and [live synthetic report](https://daijx66-crypto.github.io/agentcheckup/demo.html)
+> The image and [live synthetic report](https://daijx-ai.github.io/agentcheckup/demo.html)
 > use synthetic data and say so visibly. They do not describe the author's machine.
 
 ## Try it
