@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { lstatSync, mkdirSync, mkdtempSync, rmSync, symlinkSync, utimesSync, writeFileSync } from "node:fs";
+import { lstatSync, lutimesSync, mkdirSync, mkdtempSync, rmSync, symlinkSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, join } from "node:path";
 import test from "node:test";
@@ -14,7 +14,12 @@ function fixture() {
   writeFileSync(join(root, "nested", "two.jsonl"), "twotwo");
   writeFileSync(join(outside, "private.txt"), "must-not-be-counted");
   symlinkSync(outside, join(root, "outside-link"));
+  const older = new Date("2026-07-11T01:02:02.000Z");
   const newest = new Date("2026-07-11T01:02:03.000Z");
+  const outsideTime = new Date("2026-07-11T01:02:04.000Z");
+  utimesSync(join(root, "one.jsonl"), older, older);
+  lutimesSync(join(root, "outside-link"), older, older);
+  utimesSync(join(outside, "private.txt"), outsideTime, outsideTime);
   utimesSync(join(root, "nested", "two.jsonl"), newest, newest);
   return { home, outside, root, newest };
 }
